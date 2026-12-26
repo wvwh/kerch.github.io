@@ -1,4 +1,4 @@
-# LotusSec — Personal Portfolio
+# kerch — Personal Portfolio
 
 A simple monochromatic Next.js portfolio.
 
@@ -25,4 +25,4 @@ Update shared portfolio information in `src/data/portfolio.ts`. Projects, focus 
 
 The site is exported as static files (`output: "export"` in `next.config.ts`) and published to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
-The repository must be named `lotussec.github.io` so the site is served from the root URL: https://lotussec.github.io
+The repository is named `kerch.github.io` and the site is published at https://wvwh.github.io/kerch.github.io/
