@@ -14,11 +14,11 @@ export type FocusArea = {
   description: string;
 };
 
-const GITHUB_USER = "LotusSec";
+const GITHUB_USER = "wvwh";
 const repo = (name: string) => `https://github.com/${GITHUB_USER}/${name}`;
 
 export const profile = {
-  name: "LotusSec",
+  name: "kerch",
   role: "Digital Investigator · OSINT",
   location: "São Paulo, Brazil",
 };
